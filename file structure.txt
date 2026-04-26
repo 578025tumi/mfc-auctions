@@ -1,0 +1,13 @@
+mfc-auctions/
+├── app/
+│   ├── layout.js         # Global Wrapper (Navbar/Footer)
+│   ├── page.js           # The Main "VIEW" Page (Catalogue)
+│   ├── components/
+│   │   ├── Navbar.js      # Navigation
+│   │   ├── VehicleCard.js # Individual Car UI
+│   │   ├── FilterBar.js   # Search and Filters
+│   │   └── AuctionInfo.js # Countdown & Auction Details
+│   └── data/
+│       └── vehicles.js    # Mock data for the catalogue
+├── public/
+│   └── images/            # Vehicle photos
