@@ -26,7 +26,7 @@ export default function Home() {
         <div className="bg-slate-900 rounded-2xl p-8 mb-8 text-white flex flex-col md:flex-row justify-between items-center">
           <div>
             <h2 className="text-3xl font-bold mb-2">Upcoming Repo Auction</h2>
-            <p className="text-gray-400">Location: Johannesburg South | Date: 25th Oct 2023, 10:00 AM</p>
+            <p className="text-gray-400">Location: Johannesburg South | Date: 28th&29th Apr 2026, 10:00 AM</p>
           </div>
           <div className="mt-6 md:mt-0 text-center border-l-0 md:border-l border-gray-700 md:pl-8">
             <p className="text-sm text-gray-400 uppercase">Auction Starts In</p>
